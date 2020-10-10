@@ -22,5 +22,6 @@ Welcome to the translation wiki!
 3.
 
 
-# 
+# 기타 결정사항
 
+[[역자주는 각주(footnote)를 이용한다]]
